@@ -64,7 +64,7 @@ Generate the response.
         client = ollama.Client(
             host=OLLAMA_BASE_URL
         )
-        response = ollama.chat(
+        response = client.chat(
             model=MODEL_NAME,
             messages=[
                 {
